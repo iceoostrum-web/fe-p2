@@ -1,0 +1,28 @@
+body {
+  font-family: monospace;
+}
+
+.sec-licht {
+  background-color: #e6e6e6;
+  padding: 50px 0;
+}
+
+.sec-donker {
+  background-color: #b3b3b3;
+  padding: 50px 0;
+}
+
+.wit-blok {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  height: 100%;
+}
+
+.service-blok {
+  transition: transform 0.2s;
+}
+
+.service-blok:hover {
+  transform: translateY(-4px);
+}
