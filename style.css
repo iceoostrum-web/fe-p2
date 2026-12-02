@@ -1,0 +1,44 @@
+.navbar {
+  background-color: #000000;
+}
+
+.navbar .nav-link {
+  color: #ffffff;
+}
+
+.navbar .nav-link:hover {
+  color: #cccccc;
+}
+
+.hero {
+  height: calc(100vh - 56px);
+  width: 100%;
+  background-image: url("cyberpunk-neon-city.jpg");
+  background-position: center center;
+  background-size: cover;
+}
+
+.hero-full {
+  height: 100vh;
+}
+
+.hero-card {
+  background-color: #000000;
+  color: #ffffff;
+  padding: 1.5em 4em 1.5em 1.5em;
+  min-width: 250px;
+}
+
+.hero-card-transparent {
+  background-color: rgba(0, 0, 0, 0.75);
+}
+
+.hero-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+}
+
+.content-section {
+  background-color: #eeeeee;
+  min-height: 150vh;
+}
