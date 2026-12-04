@@ -1,0 +1,72 @@
+body {
+  background: radial-gradient(circle, #103260 0%, #07172e 100%);
+  min-height: 220vh;
+}
+
+.bubble-container {
+  max-width: 600px;
+  min-height: 180vh;
+  padding: 40px;
+}
+
+.bubble {
+  background-color: #f1f3f5;
+  color: #111;
+  width: 210px;
+  min-height: 180px;
+  padding: 25px;
+  border-radius: 12px;
+  font-size: 19px;
+  font-weight: bold;
+  line-height: 1.3;
+  margin-bottom: 50px;
+  transition: transform 0.2s ease;
+}
+
+.bubble:hover {
+  transform: translateY(-4px);
+}
+
+.fixed-left {
+  position: fixed;
+  top: 40px;
+  left: 40px;
+}
+
+.counter {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  font-size: 14px;
+  padding: 6px 10px;
+}
+
+.bottom-right {
+  position: absolute;
+  bottom: 40px;
+  right: 40px;
+  margin-bottom: 0;
+}
+
+.sticky-top-bubble {
+  position: sticky;
+  top: 40px;
+  z-index: 10;
+}
+
+.nudge-right {
+  position: relative;
+  left: 260px;
+  top: -230px;
+}
+
+@media (max-width: 950px) {
+  .fixed-left {
+    position: static;
+  }
+
+  .nudge-right {
+    left: 30px;
+    top: 0;
+  }
+}
