@@ -4,32 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Challenge 3: Bubbles</title>
-    <link rel="stylesheet" href="../bootstrap.min.css">
+  <link rel="stylesheet" href="../bootstrap.min.css">
   <link rel="stylesheet" href="../css/style.css">
 </head>
 
 <body>
 
-  <div class="container bubble-container position-relative">
+  <div class="container bubble-container position-relative p-4">
     
-    <div class="bubble shadow fixed-left">
+    <div class="bubble fixed-left position-fixed p-4 mb-5 rounded-4 fw-bold fs-5 shadow">
       I scroll with the page!
     </div>
 
-    <div class="bubble shadow position-relative">
+    <div class="bubble position-relative p-4 mb-5 rounded-4 fw-bold fs-5 shadow">
       I have a little counter at the top right.
-      <span class="counter badge rounded-pill bg-danger">1</span>
+      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger fs-6">1</span>
     </div>
 
-    <div class="bubble shadow bottom-right">
+    <div class="bubble bottom-right position-absolute p-4 rounded-4 fw-bold fs-5 shadow">
       I am positioned bottom right of the container
     </div>
 
-    <div class="bubble shadow sticky-top-bubble">
+    <div class="bubble sticky-top p-4 mb-5 rounded-4 fw-bold fs-5 shadow">
       I scroll with the page when I reach the top.
     </div>
 
-    <div class="bubble shadow nudge-right">
+    <div class="bubble nudge-right position-relative p-4 mb-5 rounded-4 fw-bold fs-5 shadow">
       I am a little to the right.
     </div>
 
