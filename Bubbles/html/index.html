@@ -1,39 +1,84 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Challenge 3: Bubbles</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
   <link rel="stylesheet" href="../bootstrap.min.css">
-  <link rel="stylesheet" href="../css/style.css">
+
+  <title>Bubbles</title>
+  <style>
+    .bg-cirkles {
+      height: 300vh;
+      background: radial-gradient(circle at center,
+          rgb(255 255 255 / 0.03) 0vw,
+          rgb(255 255 255 / 0.03) 25vw,
+          transparent 0%),
+        radial-gradient(circle at center,
+          rgb(255 255 255 / 0.06) 25vw,
+          rgb(255 255 255 / 0.063) 50vw,
+          transparent 0%),
+        radial-gradient(circle at center,
+          rgb(255 255 255 / 0.06) 50vw,
+          rgb(255 255 255 / 0.09) 75vw,
+          transparent 0%), hsl(246, 96%, 10%);
+    }
+
+    .bubble-container {
+      min-height: 220vh;
+    }
+
+    .bubble-fixed {
+      top: 40px;
+      left: 30px;
+      z-index: 1030;
+    }
+
+    .bubble-sticky {
+      top: 30px;
+      margin-left: 280px;
+      z-index: 1020;
+    }
+
+    .bubble-pill {
+      margin-left: 360px;
+    }
+
+    .bubble-middle-right {
+      margin-left: 560px;
+      left: 40px;
+    }
+
+    .bubble-bottom-right {
+      bottom: 30px;
+      right: 30px;
+    }
+  </style>
 </head>
 
-<body>
-
-  <div class="container bubble-container position-relative p-4">
-    
-    <div class="bubble fixed-left position-fixed p-4 rounded-4 fw-bold fs-5 shadow">
-      I scroll with the page!
+<body class="bg-cirkles">
+  <div class="container bubble-container border border-danger mt-4 p-4 position-relative">
+    <div class="card w-25 p-4 position-fixed bubble-fixed shadow">
+      <h2>I scroll with the page</h2>
     </div>
 
-    <div class="bubble second-bubble position-relative p-4 mb-4 rounded-4 fw-bold fs-5 shadow">
-      I have a little counter at the top right.
-      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">1</span>
+    <div class="card w-25 p-4 position-relative bubble-pill mb-4 shadow">
+      <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">3</span>
+      <h2>I'm have a pill at the top right</h2>
     </div>
 
-    <div class="bubble bottom-right position-absolute p-4 rounded-4 fw-bold fs-5 shadow">
-      I am positioned bottom right of the container
+    <div class="card w-25 p-4 position-sticky bubble-sticky mb-4 shadow">
+      <h2>I scroll with the page until I reach the top</h2>
     </div>
 
-    <div class="bubble sticky-bubble position-sticky p-4 mb-4 rounded-4 fw-bold fs-5 shadow">
-      I scroll with the page when I reach the top.
+    <div class="card w-25 p-4 position-relative bubble-middle-right shadow">
+      <h2>I'm a in the middle and little right</h2>
     </div>
 
-    <div class="bubble nudge-right position-relative p-4 rounded-4 fw-bold fs-5 shadow">
-      I am a little to the right.
+    <div class="card w-25 p-4 position-absolute bubble-bottom-right shadow">
+      <h2>I'm at the bottom right</h2>
     </div>
-
   </div>
-
 </body>
+
 </html>
